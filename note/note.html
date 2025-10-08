@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <style>
+        /* --- PAGE D'ACCUEIL --- */
+body.welcome-page {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  font-family: "Poppins", sans-serif;
+  color: white;
+  text-align: center;
+}
+
+.welcome-container {
+  max-width: 600px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.welcome-container h1 span {
+  color: #ffda79;
+  font-weight: 700;
+}
+
+.welcome-container p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.start-btn {
+  background-color: #ffda79;
+  color: #333;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #ffeaa7;
+  transform: scale(1.05);
+}
+
+    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bienvenue | Note App</title>
+ 
+</head>
+<body class="welcome-page">
+  <div class="welcome-container">
+    <h1>Organise tes idées avec <span>Note App</span></h1>
+    <p>Reste concentré et garde toutes tes pensées au même endroit.</p>
+    <button class="start-btn" onclick="window.location.href='index.html'">
+      Start
+    </button>
+  </div>
+</body>
+
+</html>
